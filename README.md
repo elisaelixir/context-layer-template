@@ -39,6 +39,8 @@ Every context layer needs these seven files. The interview fills all of them.
 | [`goals.md`](business-context/goals.md) | North star, next 90 days, this year, numbers, bottlenecks |
 | [`team.md`](business-context/team.md) | People and AI agents, who approves what, tools, weekly rhythm |
 
+Plus [`workflow-register.md`](business-context/workflow-register.md), which your AI keeps up to date as you add workflows.
+
 ## Add more when you're ready
 
 Copy any of these from [`templates/more-context/`](templates/more-context/) into `business-context/` when you need it, or make your own. Your AI reads everything in that folder.
@@ -49,6 +51,7 @@ Copy any of these from [`templates/more-context/`](templates/more-context/) into
 | `proof.md` | You have more results and testimonials than fit in `offers.md` |
 | `story-bank.md` | You want your AI to use your real stories |
 | `content-pillars.md` | You post regularly on more than one platform |
+| `channel-strategy.md` | You want a plan per platform: audience, rules, weekly mix |
 | `operations.md` | Your team and tools outgrow `team.md` |
 | `bottlenecks.md` | You're choosing what to hand to AI next |
 | `metrics-and-baselines.md` | You want your AI to tell you if things are working |
@@ -62,6 +65,7 @@ Copy any of these from [`templates/more-context/`](templates/more-context/) into
 | [`workflows/`](workflows/) | Your recurring workflows, one file each, with a worked example |
 | [`templates/`](templates/) | Blank workflow and Story Bank templates, plus the extra context files |
 | [`evidence/`](evidence/) | Proof a workflow works before you trust it |
+| [`diagrams/`](diagrams/) | The context layer diagram, ready to edit |
 
 ## House rules
 

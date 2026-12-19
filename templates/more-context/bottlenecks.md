@@ -20,6 +20,12 @@ Example: Writing captions, chasing invoices, answering the same DM questions.
 
 Example: Clients send feedback in five different places.
 
+## Leverage points
+
+Where one fix frees up the most time.
+
+Example: A proposal template would cut 3 hours to 30 minutes.
+
 ## Quick-win candidates
 
 The first things to hand to AI. Pick from the AI Library.

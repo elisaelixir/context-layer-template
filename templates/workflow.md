@@ -18,7 +18,10 @@ flowchart LR
 | **Decisions and rules** | |
 | **Tools** | |
 | **Human approval** | What needs your yes, and where you give it |
+| **Exceptions** | Cases the workflow doesn't cover |
 | **If it fails** | What the agent does when it gets stuck |
+| **Test input** | A safe sample to try it on |
+| **Expected result** | What good looks like for that sample |
 | **Success metric** | |
 | **Baseline** | How long or how well it went before AI |
 | **Version** | 0.1 |

@@ -16,9 +16,9 @@ Example: Help wellness founders look as good online as their product is.
 
 Example: Studio today, a template shop next year, then a course.
 
-## Founder
+## Founder and team
 
-Your story in two or three lines.
+Your story in two or three lines. Who does what lives in [`team.md`](team.md).
 
 Example: Teacher for 8 years, started designing websites for friends at night, went full time in 2024.
 

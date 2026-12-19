@@ -4,11 +4,30 @@
 
 > Lines that start with `Example:` are only a guide. Replace them with your own words, or delete them.
 
-| Metric | Now | Target | Where it comes from | Checked |
-|---|---|---|---|---|
-| Example: Leads per month | 12 | 30 by March | Notion CRM | Monthly |
-| Example: Instagram followers | 12,400 | 20,000 | Instagram | Weekly |
-| Example: Hours a week on admin | 10 | 3 | My calendar | Monthly |
+## Primary programme outcome
+
+The one result that tells you AI is paying off.
+
+Example: Save 10 hours a week on admin.
+
+## Current baseline
+
+| Metric | Now | Where it comes from |
+|---|---|---|
+| Example: Leads per month | 12 | Notion CRM |
+| Example: Hours a week on admin | 10 | My calendar |
+
+## Target
+
+Example: 30 leads a month and 3 hours of admin a week by March.
+
+## Measurement method
+
+Example: Count new CRM rows each month. Log admin hours in my calendar.
+
+## Evidence source
+
+Example: Notion CRM, Google Calendar, Instagram insights.
 
 ## Review cadence
 

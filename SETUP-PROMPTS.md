@@ -30,7 +30,7 @@ Interview me to build my context layer: seven short files that tell any AI who I
 The interview has 7 sections. Each section fills one file:
 1. Business → business-context/business.md (what the business does, founder story, business model, current priorities, constraints)
 2. Brand → business-context/brand.md (identity, mission, descriptor words, how people should feel, brands I sit next to, visual identity with colours and fonts, platforms, brand boundaries)
-3. Voice → business-context/voice.md (voice principles, words I use, words I avoid, two or three real samples of my writing, how I sound on each channel)
+3. Voice → business-context/voice.md (voice principles, words I use, words I avoid, writing rules, topics I never touch, two or three real samples of my writing, how I sound on each channel)
 4. Offers → business-context/offers.md (offer ladder, each offer with price and what's included, ideal customers, their exact words, how they buy, positioning, objections and my answers, proof)
 5. Goals → business-context/goals.md (north star, next 90 days, this year, long term, numbers I track, biggest bottlenecks)
 6. Team → business-context/team.md (people and roles, AI agents and their jobs, who approves what, tools, weekly rhythm, handoffs)

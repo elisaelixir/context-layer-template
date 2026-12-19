@@ -18,6 +18,16 @@ Example: "Here's the thing", "let's make it simple", real numbers.
 
 Example: "Game-changer", "unlock", "dive in", "in today's fast-paced world", em dashes.
 
+## Anti-AI writing rules
+
+Example: No em dashes. No "it's not X, it's Y". No lists of three for rhythm. No "let's dive in". Plain words over clever ones.
+
+## Content boundaries
+
+Topics you never touch.
+
+Example: No politics. No other creators' drama. No income screenshots.
+
 ## Approved examples
 
 Paste two or three things you wrote that sound most like you: a post, an email, a caption. These teach your AI more than any rule.

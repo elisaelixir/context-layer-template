@@ -27,7 +27,7 @@ Start with one agent. Add a specialist only when a job keeps coming back.
 
 1. Pick one from the AI Library (each agent comes as its own zip), or copy [`_template/`](_template/README.md) to make your own.
 2. Put it in its own folder here, for example `agents/copywriter/`.
-3. Add a row to the roster above and to [`team.md`](../business-context/team.md).
+3. Add a row to the roster above, to [`team.md`](../business-context/team.md) and to the [workflow register](../business-context/workflow-register.md).
 
 ## Rules for every agent
 
