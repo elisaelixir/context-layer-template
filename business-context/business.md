@@ -6,6 +6,8 @@
 
 > Lines that start with `Example:` are only a guide. Replace them with your own words, or delete them.
 
+Not running a business yet? Use this file for your job, your course or your project. The same headings work.
+
 ## Company
 
 ### Mission
