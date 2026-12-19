@@ -4,6 +4,8 @@
 
 This is the same structure we run our own business on, with every private detail taken out. Fill it once, plug it into every AI you use, and stop re-explaining yourself.
 
+**Created by [Elisa](https://github.com/elisaelixir) (@eeelistar).** I designed this context layer format and template to run my own business with AI agents, and I share it free with everyone. The full set of agents, skills and workflows that plug into it lives in my AI Library.
+
 ## How it fits together
 
 ```mermaid
@@ -76,3 +78,7 @@ Copy any of these from [`templates/more-context/`](templates/more-context/) into
 5. **Keep it alive.** Every time you re-explain something to an AI, add it here and update "Last reviewed".
 
 Make it yours: rename files, add new ones, delete what you don't need.
+
+---
+
+Context layer format and template © Elisa ([@eeelistar](https://github.com/elisaelixir)). Free to copy and use for your own business. If you share it or build on it, please credit the original.
