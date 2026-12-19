@@ -81,4 +81,4 @@ Make it yours: rename files, add new ones, delete what you don't need.
 
 ---
 
-Context layer format and template © Elisa ([@eeelistar](https://github.com/elisaelixir)). Free to copy and use for your own business. If you share it or build on it, please credit the original.
+**License:** [CC BY 4.0](LICENSE). Free to use, copy and adapt, including for clients, as long as you credit the author: *"Context layer template by Elisa (@eeelistar)"* with a link back to this repo. What you write in your own copy belongs to you.
